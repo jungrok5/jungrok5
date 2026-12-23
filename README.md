@@ -22,17 +22,48 @@ database. I prefer leading technology hands-on to leading it through management.
 | **1,000+ cursors** | synchronized in a single browser space, conflict-free |
 | **2,000 → 8,000** | stable concurrent users, 3-month optimization assignment |
 
-### Personal projects
+### machine-wilds: a 3D world you can walk through in the browser
 
-Experiments in how far each domain can be pushed with AI and models as tools.
+[![machine-wilds: a giant walking machine against the low sun, with the player's walker at its feet](https://raw.githubusercontent.com/jungrok5/machine-wilds/main/docs/og.jpg)](https://wilds.num2323.com/)
+
+**[▶ Play it](https://wilds.num2323.com/)** · [Watch the film (2 min 47 s)](https://wilds.num2323.com/?film=1) · [Source](https://github.com/jungrok5/machine-wilds)
+
+A deferred renderer on WebGPU, with a WebGL 2 fallback, and giant machines assembled from code. Two habits come from
+server work. A patrolling machine's pose is a pure function of the world clock, so any frame can be recomputed. Nothing
+is rendered until every machine passes 27 automated limits (planted feet slip 0.00 mm, against a 4 mm limit).
+
+### Working with AI agents
+
+Since May 2026 I have built personal projects with Claude Code. I decide what to build, set the rules and the
+automated checks, and accept or reject the result. The agents write most of the code. These repositories hold the method:
+
+| Project | What it is | Notable |
+|---|---|---|
+| **motion-skills** 🔒 | Claude Code skills that make films, 3D worlds and interactive pages in code | **113 skills** since October 2026: Canvas and three.js films, walkable worlds, and web pages drawn by WebGL whose text stays selectable. machine-wilds started here |
+| [**ai-code-collaboration-best-practices**](https://github.com/jungrok5/ai-code-collaboration-best-practices) | GitHub template for teams that work with AI agents | Claude Code, Copilot, Cursor, Codex and Gemini read one set of rules and pass the same checks before `main`; a person approves every merge · [guide](https://jungrok5.github.io/ai-code-collaboration-best-practices/) |
+| [**ai-design**](https://github.com/jungrok5/ai-design) | Claude Code plugin that checks AI-written text and UI after each edit | Rules measured on paired AI and human documents, false positives published · [page](https://jungrok5.github.io/ai-design/) |
+| [**x-eo**](https://github.com/jungrok5/x-eo) | Claude Code plugin that audits, fixes and verifies a site for search and AI answers | Labels every finding by the strength of its evidence · [page](https://jungrok5.github.io/x-eo/) |
+
+### Servers and networking
+
+| Project | What it is | Notable |
+|---|---|---|
+| [**Game Lag White Paper**](https://jungrok5.github.io/mmo-lag-anatomy/en/) | 228 causes of online game lag, from the player's screen to the server database | 28 interactive experiments, 12 languages · [source](https://github.com/jungrok5/mmo-lag-anatomy) |
+| [**mmo-server-explained**](https://jungrok5.github.io/mmo-server-explained/) | 12 MMO server and network topics as short films drawn in code (Korean) | Ticks, broadcast, TCP retransmission; each with a written explanation and a glossary · [source](https://github.com/jungrok5/mmo-server-explained) |
+| [**Cat Plaza**](https://moolcot.com/) 🔒 | Browser plaza where everyone dances together on the hour | **10,484 concurrent connections** in a bot load test on one 2-core server, CPU at 50–60% |
+
+### More projects
 
 | Project | What it is | Notable |
 |---|---|---|
 | **Hellfarm** 🔒 | Hack-and-slash action game (Godot · C#) | **128M entities simulated concurrently**; dense-horde O(n²) cut from 2,500 ms to 38 ms per frame |
 | **ZeroLlama** 🔒 | Agentic coding client for local models (TypeScript · llama.cpp) | Runs a **35B-class model on 8 GB VRAM** by offloading MoE experts to CPU RAM |
+| [**one-scroll-bible**](https://github.com/jungrok5/one-scroll-bible) | The Bible as one scroll, **200+ languages** | Live at [one-scroll-bible.com](https://one-scroll-bible.com/), with a [14-minute film](https://one-scroll-bible.com/film/) drawn in code by the browser |
+| [**Air Strings**](https://strings.num2323.com/) | Instrument played in the air in front of a phone camera | Hand tracking stays on the device, nothing to install · [source](https://github.com/jungrok5/air-strings) |
+| [**HEADCRASH**](https://jungrok5.github.io/headcrash-public/) | Arena action game for a contest with a 1.44 MB limit | The whole game is one 927,744-byte executable |
+| [**zerollama-dashboard**](https://github.com/jungrok5/zerollama-dashboard) | Live monitor for llama.cpp servers in a single HTML file | [Demo](https://jungrok5.github.io/zerollama-dashboard/?demo=1) runs without a server |
 | [**ondevice-imagen**](https://github.com/jungrok5/ondevice-imagen) | On-device image generation (Kotlin · ONNX Runtime) | Stable Diffusion inference pipeline implemented natively for Android |
-| [**one-scroll-bible**](https://github.com/jungrok5/one-scroll-bible) | The Bible as one scroll, **200+ languages** | Live at [one-scroll-bible.com](https://one-scroll-bible.com/) |
-| [**thesauros**](https://github.com/jungrok5/thesauros) | Equity buy-timing analysis and alerting | Production: collection → analysis → backtest → alerts |
+| [**thesauros**](https://github.com/jungrok5/thesauros) | Equity buy-timing analysis and alerting | Production: collection → analysis → backtest → alerts, with rule-based decisions and no LLM calls |
 
 ### Stack
 
@@ -40,6 +71,7 @@ Experiments in how far each domain can be pushed with AI and models as tools.
 `Orleans` `gRPC/TCP` `IOCP` `ASP.NET` `Node.js` `sharding`
 `MSSQL` `Redis/Garnet` `MongoDB` `EntityFramework`
 `Unreal Engine 3/4/5` `Unity3D` `Godot` `Recast/Detour` `voxel navmesh`
-`MCP (own implementation)` `llama.cpp` `ONNX Runtime`
+`WebGPU` `WebGL 2` `three.js` `GLSL/WGSL`
+`Claude Code skills & plugins` `MCP (own implementation)` `llama.cpp` `ONNX Runtime`
 
-<!-- 🔒 = private repository -->
+<sub>🔒 = private repository</sub>
