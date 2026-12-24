@@ -25,28 +25,34 @@ database. I prefer leading technology hands-on to leading it through management.
 
 ### skills: films and moving pictures, made in code
 
-**Recent**
+**Featured**
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://skills.num2323.com/en/works/digital-actor/"><img src="works/digital-actor.jpg" width="100%" alt="WARLORD: A general speaks to his army before battle"></a><br><b><a href="https://skills.num2323.com/en/works/digital-actor/">WARLORD</a></b><br><sub>A general speaks to his army before battle</sub></td>
-<td width="33%" valign="top"><a href="https://skills.num2323.com/en/works/boss-battle-trailer/"><img src="works/boss-battle-trailer.jpg" width="100%" alt="WALLBREAKER: A beast breaks the gate; a machine holds the square"></a><br><b><a href="https://skills.num2323.com/en/works/boss-battle-trailer/">WALLBREAKER</a></b><br><sub>A beast breaks the gate; a machine holds the square</sub></td>
-<td width="33%" valign="top"><a href="https://skills.num2323.com/en/works/cel-cfx-film/"><img src="works/cel-cfx-film.jpg" width="100%" alt="THE DAWN BELL: A hunter in a Korean gat hat fights a vampire at dawn"></a><br><b><a href="https://skills.num2323.com/en/works/cel-cfx-film/">THE DAWN BELL</a></b><br><sub>A hunter in a Korean gat hat fights a vampire at dawn</sub></td>
+<td width="50%" valign="top"><a href="https://skills.num2323.com/en/works/digital-actor/"><img src="works/digital-actor.jpg" width="100%" alt="WARLORD: A general speaks to his army before battle"></a><br><b><a href="https://skills.num2323.com/en/works/digital-actor/">WARLORD</a></b><br><sub>A general speaks to his army before battle</sub></td>
+<td width="50%" valign="top"><a href="https://skills.num2323.com/en/works/machine-wilds/"><img src="works/machine-wilds.jpg" width="100%" alt="Machine Wilds: Walk among giant machines in a misty forest"></a><br><b><a href="https://skills.num2323.com/en/works/machine-wilds/">Machine Wilds</a></b><br><sub>Walk among giant machines in a misty forest</sub></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://skills.num2323.com/en/works/mixed-style-film/"><img src="works/mixed-style-film.jpg" width="100%" alt="LIGHTS OUT: Forty-seven street lamps go dark. Every witness remembers it differently"></a><br><b><a href="https://skills.num2323.com/en/works/mixed-style-film/">LIGHTS OUT</a></b><br><sub>Forty-seven street lamps go dark. Every witness remembers it differently</sub></td>
-<td width="33%" valign="top"><a href="https://skills.num2323.com/en/works/mmo-field-battle/"><img src="works/mmo-field-battle.jpg" width="100%" alt="Helion Wastes: A mobile MMORPG battle in the ruins of a sun temple"></a><br><b><a href="https://skills.num2323.com/en/works/mmo-field-battle/">Helion Wastes</a></b><br><sub>A mobile MMORPG battle in the ruins of a sun temple</sub></td>
+<td width="50%" valign="top"><a href="https://skills.num2323.com/en/works/soft-touch-film/"><img src="works/soft-touch-film.jpg" width="100%" alt="A Light Touch: On the night of a lantern festival, a glowing seed lands on her fingertip"></a><br><b><a href="https://skills.num2323.com/en/works/soft-touch-film/">A Light Touch</a></b><br><sub>On the night of a lantern festival, a glowing seed lands on her fingertip</sub></td>
+<td width="50%" valign="top"><a href="https://skills.num2323.com/en/works/boss-battle-trailer/"><img src="works/boss-battle-trailer.jpg" width="100%" alt="WALLBREAKER: A beast breaks the gate; a machine holds the square"></a><br><b><a href="https://skills.num2323.com/en/works/boss-battle-trailer/">WALLBREAKER</a></b><br><sub>A beast breaks the gate; a machine holds the square</sub></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://skills.num2323.com/en/works/scanned-realm/"><img src="works/scanned-realm.jpg" width="100%" alt="A Day in Silverford: Night falls on the village as you walk the lane"></a><br><b><a href="https://skills.num2323.com/en/works/scanned-realm/">A Day in Silverford</a></b><br><sub>Night falls on the village as you walk the lane</sub></td>
+<td width="33%" valign="top"><a href="https://skills.num2323.com/en/works/speedpaint-replay/"><img src="works/speedpaint-replay.jpg" width="100%" alt="Ginkgo Evening: One picture, from rough sketch to the last touch"></a><br><b><a href="https://skills.num2323.com/en/works/speedpaint-replay/">Ginkgo Evening</a></b><br><sub>One picture, from rough sketch to the last touch</sub></td>
 <td width="33%" valign="top"><a href="https://skills.num2323.com/en/works/pixel-rig-combat/"><img src="works/pixel-rig-combat.jpg" width="100%" alt="THE TIDE MARKET: Three stallkeepers defend a seaside market, and you can play them"></a><br><b><a href="https://skills.num2323.com/en/works/pixel-rig-combat/">THE TIDE MARKET</a></b><br><sub>Three stallkeepers defend a seaside market, and you can play them</sub></td>
 </tr>
 </table>
 
-**Selected**
+**Also recent**
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://skills.num2323.com/en/works/walking-colossus/"><img src="works/walking-colossus.jpg" width="100%" alt="Low Tide: A container ship walks out over the mudflats"></a><br><b><a href="https://skills.num2323.com/en/works/walking-colossus/">Low Tide</a></b><br><sub>A container ship walks out over the mudflats</sub></td>
-<td width="33%" valign="top"><a href="https://skills.num2323.com/en/works/living-realm/"><img src="works/living-realm.jpg" width="100%" alt="Silverford: Walk a village where it rains and the sun goes down"></a><br><b><a href="https://skills.num2323.com/en/works/living-realm/">Silverford</a></b><br><sub>Walk a village where it rains and the sun goes down</sub></td>
-<td width="33%" valign="top"><a href="https://skills.num2323.com/en/works/dragon-realm/"><img src="works/dragon-realm.jpg" width="100%" alt="The Azure Dragon: A river serpent wins the pearl and becomes the azure dragon"></a><br><b><a href="https://skills.num2323.com/en/works/dragon-realm/">The Azure Dragon</a></b><br><sub>A river serpent wins the pearl and becomes the azure dragon</sub></td>
+<td width="33%" valign="top"><a href="https://skills.num2323.com/en/works/cel-cfx-film/"><img src="works/cel-cfx-film.jpg" width="100%" alt="THE DAWN BELL: A hunter in a Korean gat hat fights a vampire at dawn"></a><br><b><a href="https://skills.num2323.com/en/works/cel-cfx-film/">THE DAWN BELL</a></b><br><sub>A hunter in a Korean gat hat fights a vampire at dawn</sub></td>
+<td width="33%" valign="top"><a href="https://skills.num2323.com/en/works/mixed-style-film/"><img src="works/mixed-style-film.jpg" width="100%" alt="LIGHTS OUT: Forty-seven street lamps go dark. Every witness remembers it differently"></a><br><b><a href="https://skills.num2323.com/en/works/mixed-style-film/">LIGHTS OUT</a></b><br><sub>Forty-seven street lamps go dark. Every witness remembers it differently</sub></td>
+<td width="33%" valign="top"><a href="https://skills.num2323.com/en/works/mmo-field-battle/"><img src="works/mmo-field-battle.jpg" width="100%" alt="Helion Wastes: A mobile MMORPG battle in the ruins of a sun temple"></a><br><b><a href="https://skills.num2323.com/en/works/mmo-field-battle/">Helion Wastes</a></b><br><sub>A mobile MMORPG battle in the ruins of a sun temple</sub></td>
 </tr>
 </table>
 
