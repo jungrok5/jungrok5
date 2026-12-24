@@ -25,18 +25,35 @@ database. I prefer leading technology hands-on to leading it through management.
 
 ### skills: films and moving pictures, made in code
 
-<a href="https://skills.num2323.com/en/works/mixed-style-film/"><img src="https://skills.num2323.com/covers/mixed-style-film.jpg" width="32%" alt="LIGHTS OUT: Forty-seven street lamps go dark. Every witness remembers it differently"></a>
-<a href="https://skills.num2323.com/en/works/dragon-realm/"><img src="https://skills.num2323.com/covers/dragon-realm.jpg" width="32%" alt="The Azure Dragon: A river serpent wins the pearl and becomes the azure dragon"></a>
-<a href="https://skills.num2323.com/en/works/anime-scenery-render/"><img src="https://skills.num2323.com/covers/anime-scenery-render.jpg" width="32%" alt="The Bus Stop on the Hill: Wind passes a bus stop at the top of the road"></a>
-<br>
-<a href="https://skills.num2323.com/en/works/ink-summoning/"><img src="https://skills.num2323.com/covers/ink-summoning.jpg" width="32%" alt="Dragon and Tiger: Strokes left in the air by a huge brush become a tiger and a dragon"></a>
-<a href="https://skills.num2323.com/en/works/pixel-diorama/"><img src="https://skills.num2323.com/covers/pixel-diorama.jpg" width="32%" alt="Halloween Rain: A cottage on a floating island, on a rainy night"></a>
-<a href="https://skills.num2323.com/en/works/pop-up-textbook/"><img src="https://skills.num2323.com/covers/pop-up-textbook.jpg" width="32%" alt="A Science Book on the Desk: Turn the page and circuits and moons pop up"></a>
+**Recent**
 
-**[▶ See the works](https://skills.num2323.com/en/)** · [한국어](https://skills.num2323.com/)
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://skills.num2323.com/en/works/digital-actor/"><img src="works/digital-actor.jpg" width="100%" alt="WARLORD: A general speaks to his army before battle"></a><br><b><a href="https://skills.num2323.com/en/works/digital-actor/">WARLORD</a></b><br><sub>A general speaks to his army before battle</sub></td>
+<td width="33%" valign="top"><a href="https://skills.num2323.com/en/works/boss-battle-trailer/"><img src="works/boss-battle-trailer.jpg" width="100%" alt="WALLBREAKER: A beast breaks the gate; a machine holds the square"></a><br><b><a href="https://skills.num2323.com/en/works/boss-battle-trailer/">WALLBREAKER</a></b><br><sub>A beast breaks the gate; a machine holds the square</sub></td>
+<td width="33%" valign="top"><a href="https://skills.num2323.com/en/works/cel-cfx-film/"><img src="works/cel-cfx-film.jpg" width="100%" alt="THE DAWN BELL: A hunter in a Korean gat hat fights a vampire at dawn"></a><br><b><a href="https://skills.num2323.com/en/works/cel-cfx-film/">THE DAWN BELL</a></b><br><sub>A hunter in a Korean gat hat fights a vampire at dawn</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://skills.num2323.com/en/works/mixed-style-film/"><img src="works/mixed-style-film.jpg" width="100%" alt="LIGHTS OUT: Forty-seven street lamps go dark. Every witness remembers it differently"></a><br><b><a href="https://skills.num2323.com/en/works/mixed-style-film/">LIGHTS OUT</a></b><br><sub>Forty-seven street lamps go dark. Every witness remembers it differently</sub></td>
+<td width="33%" valign="top"><a href="https://skills.num2323.com/en/works/mmo-field-battle/"><img src="works/mmo-field-battle.jpg" width="100%" alt="Helion Wastes: A mobile MMORPG battle in the ruins of a sun temple"></a><br><b><a href="https://skills.num2323.com/en/works/mmo-field-battle/">Helion Wastes</a></b><br><sub>A mobile MMORPG battle in the ruins of a sun temple</sub></td>
+<td width="33%" valign="top"><a href="https://skills.num2323.com/en/works/pixel-rig-combat/"><img src="works/pixel-rig-combat.jpg" width="100%" alt="THE TIDE MARKET: Three stallkeepers defend a seaside market, and you can play them"></a><br><b><a href="https://skills.num2323.com/en/works/pixel-rig-combat/">THE TIDE MARKET</a></b><br><sub>Three stallkeepers defend a seaside market, and you can play them</sub></td>
+</tr>
+</table>
 
-114 works made with my own Claude Code skills: films, animation, paintings, pixel art, explainers, and web pages you can
-pull apart. Open one to watch it or try it on the page. New skills are added as they are finished.
+**Selected**
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://skills.num2323.com/en/works/walking-colossus/"><img src="works/walking-colossus.jpg" width="100%" alt="Low Tide: A container ship walks out over the mudflats"></a><br><b><a href="https://skills.num2323.com/en/works/walking-colossus/">Low Tide</a></b><br><sub>A container ship walks out over the mudflats</sub></td>
+<td width="33%" valign="top"><a href="https://skills.num2323.com/en/works/living-realm/"><img src="works/living-realm.jpg" width="100%" alt="Silverford: Walk a village where it rains and the sun goes down"></a><br><b><a href="https://skills.num2323.com/en/works/living-realm/">Silverford</a></b><br><sub>Walk a village where it rains and the sun goes down</sub></td>
+<td width="33%" valign="top"><a href="https://skills.num2323.com/en/works/dragon-realm/"><img src="works/dragon-realm.jpg" width="100%" alt="The Azure Dragon: A river serpent wins the pearl and becomes the azure dragon"></a><br><b><a href="https://skills.num2323.com/en/works/dragon-realm/">The Azure Dragon</a></b><br><sub>A river serpent wins the pearl and becomes the azure dragon</sub></td>
+</tr>
+</table>
+
+**[▶ See all the works](https://skills.num2323.com/en/)** · [한국어](https://skills.num2323.com/)
+
+Made with my own Claude Code skills: films, animation, paintings, pixel art, explainers, and web pages you can pull
+apart. Open one to watch it or try it on the page. New ones are added as they are finished.
 
 ### machine-wilds: a 3D world you can walk through in the browser
 
@@ -55,7 +72,7 @@ automated checks, and accept or reject the result. The agents write most of the 
 
 | Project | What it is | Notable |
 |---|---|---|
-| [**motion-skills**](https://skills.num2323.com/en/) 🔒 | Claude Code skills that make films, 3D worlds and interactive pages in code | **119 skills** since October 2026: Canvas and three.js films, walkable worlds, and web pages drawn by WebGL whose text stays selectable. machine-wilds started here |
+| [**motion-skills**](https://skills.num2323.com/en/) 🔒 | Claude Code skills that make films, 3D worlds and interactive pages in code | Canvas and three.js films, walkable worlds, and web pages drawn by WebGL whose text stays selectable. machine-wilds started here |
 | [**ai-code-collaboration-best-practices**](https://github.com/jungrok5/ai-code-collaboration-best-practices) | GitHub template for teams that work with AI agents | Claude Code, Copilot, Cursor, Codex and Gemini read one set of rules and pass the same checks before `main`; a person approves every merge · [guide](https://jungrok5.github.io/ai-code-collaboration-best-practices/) |
 | [**ai-design**](https://github.com/jungrok5/ai-design) | Claude Code plugin that checks AI-written text and UI after each edit | Rules measured on paired AI and human documents, false positives published · [page](https://jungrok5.github.io/ai-design/) |
 | [**x-eo**](https://github.com/jungrok5/x-eo) | Claude Code plugin that audits, fixes and verifies a site for search and AI answers | Labels every finding by the strength of its evidence · [page](https://jungrok5.github.io/x-eo/) |
