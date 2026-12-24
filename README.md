@@ -7,6 +7,7 @@ physics and virtual-actor distributed systems — and I optimize across the whol
 database. I prefer leading technology hands-on to leading it through management.
 
 📄 **[Resume (English)](https://jungrok5.github.io/resume/en/)** · **[이력서 (한국어 · 전문)](https://jungrok5.github.io/resume/)** · **[3D interactive](https://jungrok5.github.io/resume/interactive.html)**
+🎬 **[skills.num2323.com](https://skills.num2323.com/en/)**: films, animation and interactive pages made in code  
 💼 [LinkedIn](https://www.linkedin.com/in/jungrok5) · ✉️ jungrok5@gmail.com
 
 ---
@@ -21,6 +22,21 @@ database. I prefer leading technology hands-on to leading it through management.
 | **240K req/sec** | gRPC load-test ceiling · 50K TPS on EntityFramework |
 | **1,000+ cursors** | synchronized in a single browser space, conflict-free |
 | **2,000 → 8,000** | stable concurrent users, 3-month optimization assignment |
+
+### skills: films and moving pictures, made in code
+
+<a href="https://skills.num2323.com/en/works/mixed-style-film/"><img src="https://skills.num2323.com/covers/mixed-style-film.jpg" width="32%" alt="LIGHTS OUT: Forty-seven street lamps go dark. Every witness remembers it differently"></a>
+<a href="https://skills.num2323.com/en/works/dragon-realm/"><img src="https://skills.num2323.com/covers/dragon-realm.jpg" width="32%" alt="The Azure Dragon: A river serpent wins the pearl and becomes the azure dragon"></a>
+<a href="https://skills.num2323.com/en/works/anime-scenery-render/"><img src="https://skills.num2323.com/covers/anime-scenery-render.jpg" width="32%" alt="The Bus Stop on the Hill: Wind passes a bus stop at the top of the road"></a>
+<br>
+<a href="https://skills.num2323.com/en/works/ink-summoning/"><img src="https://skills.num2323.com/covers/ink-summoning.jpg" width="32%" alt="Dragon and Tiger: Strokes left in the air by a huge brush become a tiger and a dragon"></a>
+<a href="https://skills.num2323.com/en/works/pixel-diorama/"><img src="https://skills.num2323.com/covers/pixel-diorama.jpg" width="32%" alt="Halloween Rain: A cottage on a floating island, on a rainy night"></a>
+<a href="https://skills.num2323.com/en/works/pop-up-textbook/"><img src="https://skills.num2323.com/covers/pop-up-textbook.jpg" width="32%" alt="A Science Book on the Desk: Turn the page and circuits and moons pop up"></a>
+
+**[▶ See the works](https://skills.num2323.com/en/)** · [한국어](https://skills.num2323.com/)
+
+112 works made with my own Claude Code skills: films, animation, paintings, pixel art, explainers, and web pages you can
+pull apart. Open one to watch it or try it on the page. New skills are added as they are finished.
 
 ### machine-wilds: a 3D world you can walk through in the browser
 
@@ -39,7 +55,7 @@ automated checks, and accept or reject the result. The agents write most of the 
 
 | Project | What it is | Notable |
 |---|---|---|
-| **motion-skills** 🔒 | Claude Code skills that make films, 3D worlds and interactive pages in code | **113 skills** since October 2026: Canvas and three.js films, walkable worlds, and web pages drawn by WebGL whose text stays selectable. machine-wilds started here |
+| [**motion-skills**](https://skills.num2323.com/en/) 🔒 | Claude Code skills that make films, 3D worlds and interactive pages in code | **119 skills** since October 2026: Canvas and three.js films, walkable worlds, and web pages drawn by WebGL whose text stays selectable. machine-wilds started here |
 | [**ai-code-collaboration-best-practices**](https://github.com/jungrok5/ai-code-collaboration-best-practices) | GitHub template for teams that work with AI agents | Claude Code, Copilot, Cursor, Codex and Gemini read one set of rules and pass the same checks before `main`; a person approves every merge · [guide](https://jungrok5.github.io/ai-code-collaboration-best-practices/) |
 | [**ai-design**](https://github.com/jungrok5/ai-design) | Claude Code plugin that checks AI-written text and UI after each edit | Rules measured on paired AI and human documents, false positives published · [page](https://jungrok5.github.io/ai-design/) |
 | [**x-eo**](https://github.com/jungrok5/x-eo) | Claude Code plugin that audits, fixes and verifies a site for search and AI answers | Labels every finding by the strength of its evidence · [page](https://jungrok5.github.io/x-eo/) |
