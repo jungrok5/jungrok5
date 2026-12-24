@@ -35,7 +35,7 @@ database. I prefer leading technology hands-on to leading it through management.
 
 **[▶ See the works](https://skills.num2323.com/en/)** · [한국어](https://skills.num2323.com/)
 
-112 works made with my own Claude Code skills: films, animation, paintings, pixel art, explainers, and web pages you can
+114 works made with my own Claude Code skills: films, animation, paintings, pixel art, explainers, and web pages you can
 pull apart. Open one to watch it or try it on the page. New skills are added as they are finished.
 
 ### machine-wilds: a 3D world you can walk through in the browser
