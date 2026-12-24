@@ -36,6 +36,10 @@ database. I prefer leading technology hands-on to leading it through management.
 <td width="50%" valign="top"><a href="https://skills.num2323.com/en/works/soft-touch-film/"><img src="works/soft-touch-film.jpg" width="100%" alt="A Light Touch: On the night of a lantern festival, a glowing seed lands on her fingertip"></a><br><b><a href="https://skills.num2323.com/en/works/soft-touch-film/">A Light Touch</a></b><br><sub>On the night of a lantern festival, a glowing seed lands on her fingertip</sub></td>
 <td width="50%" valign="top"><a href="https://skills.num2323.com/en/works/boss-battle-trailer/"><img src="works/boss-battle-trailer.jpg" width="100%" alt="WALLBREAKER: A beast breaks the gate; a machine holds the square"></a><br><b><a href="https://skills.num2323.com/en/works/boss-battle-trailer/">WALLBREAKER</a></b><br><sub>A beast breaks the gate; a machine holds the square</sub></td>
 </tr>
+<tr>
+<td width="50%" valign="top"><a href="https://skills.num2323.com/en/works/walking-colossus/"><img src="works/walking-colossus.jpg" width="100%" alt="Low Tide: A container ship walks out over the mudflats"></a><br><b><a href="https://skills.num2323.com/en/works/walking-colossus/">Low Tide</a></b><br><sub>A container ship walks out over the mudflats</sub></td>
+<td width="50%" valign="top"><a href="https://skills.num2323.com/en/works/lived-in-room/"><img src="works/lived-in-room.jpg" width="100%" alt="Rooftop Tapes: A Seoul rooftop room where someone keeps the sounds of the neighbourhood"></a><br><b><a href="https://skills.num2323.com/en/works/lived-in-room/">Rooftop Tapes</a></b><br><sub>A Seoul rooftop room where someone keeps the sounds of the neighbourhood</sub></td>
+</tr>
 </table>
 
 <table>
